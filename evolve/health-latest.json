@@ -1,5 +1,5 @@
 {
- "at": "2026-11-20T22:30:32.973Z",
+ "at": "2026-11-21T22:30:30.088Z",
  "results": [
   {
    "name": "dashboard-js-syntax",
@@ -21,9 +21,9 @@
   },
   {
    "name": "projects-data",
-   "ok": false,
-   "healed": false,
-   "note": "gh 스냅샷(2026-11-20T21:03:24.313Z)보다 오래됨 재빌드 실패 spawnSync C:\\WINDOWS\\system32\\cmd.exe ETIMEDOUT"
+   "ok": true,
+   "healed": true,
+   "note": "재빌드(gh 스냅샷(2026-11-21T21:03:22.297Z)보다 오래됨)"
   },
   {
    "name": "wiki-junction",
@@ -56,7 +56,5 @@
    "note": ""
   }
  ],
- "unresolved": [
-  "projects-data"
- ]
+ "unresolved": []
 }
