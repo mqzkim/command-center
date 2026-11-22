@@ -1,5 +1,5 @@
 {
- "at": "2026-11-21T22:30:30.088Z",
+ "at": "2026-11-22T22:30:02.718Z",
  "results": [
   {
    "name": "dashboard-js-syntax",
@@ -22,8 +22,8 @@
   {
    "name": "projects-data",
    "ok": true,
-   "healed": true,
-   "note": "재빌드(gh 스냅샷(2026-11-21T21:03:22.297Z)보다 오래됨)"
+   "healed": false,
+   "note": ""
   },
   {
    "name": "wiki-junction",
