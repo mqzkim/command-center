@@ -1,88 +1,4 @@
-﻿[2026-11-27 00:03:59]   build-galaxy> RESEARCH 50
-[2026-11-27 00:03:59]   build-galaxy> INTERNAL 49
-[2026-11-27 00:03:59]   build-galaxy> WROTE galaxy-data.js
-[2026-11-27 00:03:59] build-galaxy exit=0 (0.4s)
-[2026-11-27 00:04:00]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
-[2026-11-27 00:04:00]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
-[2026-11-27 00:04:00] sync-claude-os exit=0 (0.1s)
-[2026-11-27 00:04:00]   sync-wiki-kb> skipped: claude-os offline
-[2026-11-27 00:04:00]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
-[2026-11-27 00:04:00] sync-wiki-kb exit=0 (0.1s)
-[2026-11-27 00:04:00] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
-[2026-11-27 06:03:02] === refresh start (pid 7440, loop=False)
-[2026-11-27 06:03:24]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
-[2026-11-27 06:03:24]   fetch-gh> api calls 6 | elapsed 22.2s | WROTE projects-raw.json
-[2026-11-27 06:03:24] fetch-gh exit=0 (22.2s)
-[2026-11-27 06:03:56]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
-[2026-11-27 06:03:56]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
-[2026-11-27 06:03:56]   build-projects> WROTE projects-data.js
-[2026-11-27 06:03:56] build-projects exit=0 (31.4s)
-[2026-11-27 06:03:56]   build-galaxy> CONCEPTS 145
-[2026-11-27 06:03:56]   build-galaxy> ENTITIES 284
-[2026-11-27 06:03:56]   build-galaxy> RESEARCH 50
-[2026-11-27 06:03:56]   build-galaxy> INTERNAL 49
-[2026-11-27 06:03:56]   build-galaxy> WROTE galaxy-data.js
-[2026-11-27 06:03:56] build-galaxy exit=0 (0.4s)
-[2026-11-27 06:03:56]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
-[2026-11-27 06:03:56]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
-[2026-11-27 06:03:56] sync-claude-os exit=0 (0.1s)
-[2026-11-27 06:03:56]   sync-wiki-kb> skipped: claude-os offline
-[2026-11-27 06:03:56]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
-[2026-11-27 06:03:56] sync-wiki-kb exit=0 (0.1s)
-[2026-11-27 06:03:56] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
-[2026-11-27 12:03:02] === refresh start (pid 35448, loop=False)
-[2026-11-27 12:03:24]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
-[2026-11-27 12:03:24]   fetch-gh> api calls 6 | elapsed 21.6s | WROTE projects-raw.json
-[2026-11-27 12:03:24] fetch-gh exit=0 (21.7s)
-[2026-11-27 12:03:54]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
-[2026-11-27 12:03:54]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
-[2026-11-27 12:03:54]   build-projects> WROTE projects-data.js
-[2026-11-27 12:03:54] build-projects exit=0 (30.0s)
-[2026-11-27 12:03:54]   build-galaxy> CONCEPTS 145
-[2026-11-27 12:03:54]   build-galaxy> ENTITIES 284
-[2026-11-27 12:03:54]   build-galaxy> RESEARCH 50
-[2026-11-27 12:03:54]   build-galaxy> INTERNAL 49
-[2026-11-27 12:03:54]   build-galaxy> WROTE galaxy-data.js
-[2026-11-27 12:03:54] build-galaxy exit=0 (0.4s)
-[2026-11-27 12:03:54]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
-[2026-11-27 12:03:54]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
-[2026-11-27 12:03:54] sync-claude-os exit=0 (0.1s)
-[2026-11-27 12:03:54]   sync-wiki-kb> skipped: claude-os offline
-[2026-11-27 12:03:54]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
-[2026-11-27 12:03:54] sync-wiki-kb exit=0 (0.1s)
-[2026-11-27 12:03:54] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
-[2026-11-27 18:03:02] === refresh start (pid 21388, loop=False)
-[2026-11-27 18:03:25]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
-[2026-11-27 18:03:25]   fetch-gh> api calls 6 | elapsed 23.0s | WROTE projects-raw.json
-[2026-11-27 18:03:25] fetch-gh exit=0 (23.0s)
-[2026-11-27 18:03:55]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
-[2026-11-27 18:03:55]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
-[2026-11-27 18:03:55]   build-projects> WROTE projects-data.js
-[2026-11-27 18:03:55] build-projects exit=0 (29.9s)
-[2026-11-27 18:03:55]   build-galaxy> CONCEPTS 145
-[2026-11-27 18:03:55]   build-galaxy> ENTITIES 284
-[2026-11-27 18:03:55]   build-galaxy> RESEARCH 50
-[2026-11-27 18:03:55]   build-galaxy> INTERNAL 49
-[2026-11-27 18:03:55]   build-galaxy> WROTE galaxy-data.js
-[2026-11-27 18:03:55] build-galaxy exit=0 (0.4s)
-[2026-11-27 18:03:56]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
-[2026-11-27 18:03:56]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
-[2026-11-27 18:03:56] sync-claude-os exit=0 (0.1s)
-[2026-11-27 18:03:56]   sync-wiki-kb> skipped: claude-os offline
-[2026-11-27 18:03:56]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
-[2026-11-27 18:03:56] sync-wiki-kb exit=0 (0.1s)
-[2026-11-27 18:03:56] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
-[2026-11-28 00:03:02] === refresh start (pid 44368, loop=False)
-[2026-11-28 00:03:26]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
-[2026-11-28 00:03:26]   fetch-gh> api calls 6 | elapsed 24.1s | WROTE projects-raw.json
-[2026-11-28 00:03:26] fetch-gh exit=0 (24.2s)
-[2026-11-28 00:04:07]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
-[2026-11-28 00:04:07]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
-[2026-11-28 00:04:07]   build-projects> WROTE projects-data.js
-[2026-11-28 00:04:07] build-projects exit=0 (40.4s)
-[2026-11-28 00:04:07]   build-galaxy> CONCEPTS 145
-[2026-11-28 00:04:07]   build-galaxy> ENTITIES 284
-[2026-11-28 00:04:07]   build-galaxy> RESEARCH 50
+﻿[2026-11-28 00:04:07]   build-galaxy> RESEARCH 50
 [2026-11-28 00:04:07]   build-galaxy> INTERNAL 49
 [2026-11-28 00:04:07]   build-galaxy> WROTE galaxy-data.js
 [2026-11-28 00:04:07] build-galaxy exit=0 (0.6s)
@@ -198,3 +114,87 @@
 [2026-11-29 06:03:54]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
 [2026-11-29 06:03:54] sync-wiki-kb exit=0 (0.1s)
 [2026-11-29 06:03:54] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
+[2026-11-29 12:03:02] === refresh start (pid 57276, loop=False)
+[2026-11-29 12:03:23]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
+[2026-11-29 12:03:23]   fetch-gh> api calls 6 | elapsed 20.9s | WROTE projects-raw.json
+[2026-11-29 12:03:23] fetch-gh exit=0 (21.0s)
+[2026-11-29 12:03:53]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
+[2026-11-29 12:03:53]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
+[2026-11-29 12:03:53]   build-projects> WROTE projects-data.js
+[2026-11-29 12:03:53] build-projects exit=0 (29.5s)
+[2026-11-29 12:03:53]   build-galaxy> CONCEPTS 145
+[2026-11-29 12:03:53]   build-galaxy> ENTITIES 284
+[2026-11-29 12:03:53]   build-galaxy> RESEARCH 50
+[2026-11-29 12:03:53]   build-galaxy> INTERNAL 49
+[2026-11-29 12:03:53]   build-galaxy> WROTE galaxy-data.js
+[2026-11-29 12:03:53] build-galaxy exit=0 (0.4s)
+[2026-11-29 12:03:53]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
+[2026-11-29 12:03:53]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
+[2026-11-29 12:03:53] sync-claude-os exit=0 (0.1s)
+[2026-11-29 12:03:53]   sync-wiki-kb> skipped: claude-os offline
+[2026-11-29 12:03:53]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
+[2026-11-29 12:03:53] sync-wiki-kb exit=0 (0.1s)
+[2026-11-29 12:03:53] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
+[2026-11-29 18:03:02] === refresh start (pid 33460, loop=False)
+[2026-11-29 18:03:25]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
+[2026-11-29 18:03:25]   fetch-gh> api calls 6 | elapsed 22.5s | WROTE projects-raw.json
+[2026-11-29 18:03:25] fetch-gh exit=0 (22.5s)
+[2026-11-29 18:03:54]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
+[2026-11-29 18:03:54]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
+[2026-11-29 18:03:54]   build-projects> WROTE projects-data.js
+[2026-11-29 18:03:54] build-projects exit=0 (29.5s)
+[2026-11-29 18:03:55]   build-galaxy> CONCEPTS 145
+[2026-11-29 18:03:55]   build-galaxy> ENTITIES 284
+[2026-11-29 18:03:55]   build-galaxy> RESEARCH 50
+[2026-11-29 18:03:55]   build-galaxy> INTERNAL 49
+[2026-11-29 18:03:55]   build-galaxy> WROTE galaxy-data.js
+[2026-11-29 18:03:55] build-galaxy exit=0 (0.4s)
+[2026-11-29 18:03:55]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
+[2026-11-29 18:03:55]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
+[2026-11-29 18:03:55] sync-claude-os exit=0 (0.1s)
+[2026-11-29 18:03:55]   sync-wiki-kb> skipped: claude-os offline
+[2026-11-29 18:03:55]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
+[2026-11-29 18:03:55] sync-wiki-kb exit=0 (0.1s)
+[2026-11-29 18:03:55] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
+[2026-11-30 00:03:02] === refresh start (pid 11740, loop=False)
+[2026-11-30 00:03:27]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
+[2026-11-30 00:03:27]   fetch-gh> api calls 6 | elapsed 24.6s | WROTE projects-raw.json
+[2026-11-30 00:03:27] fetch-gh exit=0 (24.7s)
+[2026-11-30 00:04:07]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
+[2026-11-30 00:04:07]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
+[2026-11-30 00:04:07]   build-projects> WROTE projects-data.js
+[2026-11-30 00:04:07] build-projects exit=0 (39.9s)
+[2026-11-30 00:04:08]   build-galaxy> CONCEPTS 145
+[2026-11-30 00:04:08]   build-galaxy> ENTITIES 284
+[2026-11-30 00:04:08]   build-galaxy> RESEARCH 50
+[2026-11-30 00:04:08]   build-galaxy> INTERNAL 49
+[2026-11-30 00:04:08]   build-galaxy> WROTE galaxy-data.js
+[2026-11-30 00:04:08] build-galaxy exit=0 (0.6s)
+[2026-11-30 00:04:08]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
+[2026-11-30 00:04:08]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
+[2026-11-30 00:04:08] sync-claude-os exit=0 (0.2s)
+[2026-11-30 00:04:08]   sync-wiki-kb> skipped: claude-os offline
+[2026-11-30 00:04:08]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
+[2026-11-30 00:04:08] sync-wiki-kb exit=0 (0.1s)
+[2026-11-30 00:04:08] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
+[2026-11-30 06:03:02] === refresh start (pid 53024, loop=False)
+[2026-11-30 06:03:23]   fetch-gh> repos 46 (non-fork 44, fork 2) | apps-in-toss 12: app-in-toss, today-task, nailmap, seoul-house-from-space, subway-timer, bamti-translator, naeheunjeok, kid-cheer-call, eomma-choiae, conclusion-card, coffee, diamond-gather
+[2026-11-30 06:03:23]   fetch-gh> api calls 6 | elapsed 20.6s | WROTE projects-raw.json
+[2026-11-30 06:03:23] fetch-gh exit=0 (20.6s)
+[2026-11-30 06:03:53]   build-projects> dirs scanned 269 | items 101 | visible 75 | toss 20 (launch-status 17)
+[2026-11-30 06:03:53]   build-projects> byCategory {"side-project":19,"knowledge-wiki":1,"harness-ai-infra":6,"apps-in-toss":20,"landing-docs":3,"legacy":26} byStage {"mvp_prd":3,"store_assets":3,"registration_draft":4,"sandbox_qa":5,"released":2,"unverified":3}
+[2026-11-30 06:03:53]   build-projects> WROTE projects-data.js
+[2026-11-30 06:03:53] build-projects exit=0 (29.8s)
+[2026-11-30 06:03:53]   build-galaxy> CONCEPTS 145
+[2026-11-30 06:03:53]   build-galaxy> ENTITIES 284
+[2026-11-30 06:03:53]   build-galaxy> RESEARCH 50
+[2026-11-30 06:03:53]   build-galaxy> INTERNAL 49
+[2026-11-30 06:03:53]   build-galaxy> WROTE galaxy-data.js
+[2026-11-30 06:03:53] build-galaxy exit=0 (0.4s)
+[2026-11-30 06:03:53]   sync-claude-os> skipped: claude-os offline (http://localhost:8051: ECONNREFUSED)
+[2026-11-30 06:03:53]   sync-claude-os> upserted=0 deleted=0 skipped=101 errors=0
+[2026-11-30 06:03:53] sync-claude-os exit=0 (0.1s)
+[2026-11-30 06:03:53]   sync-wiki-kb> skipped: claude-os offline
+[2026-11-30 06:03:53]   sync-wiki-kb> scanned=0 upserted=0 deleted=0 unchanged=0 errors=0
+[2026-11-30 06:03:53] sync-wiki-kb exit=0 (0.1s)
+[2026-11-30 06:03:53] === refresh end (gh=0 build-projects=0 build-galaxy=0 sync-claude-os=0 sync-wiki-kb=0)
