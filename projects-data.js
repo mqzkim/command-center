@@ -1,12 +1,12 @@
 // 자동 생성 — build-projects.mjs (로컬 클론 스캔 + projects-raw.json(gh) + .launch/launch-status.json + ~/.wiki 링크)
-// 생성: 2026-12-16 22:31Z · 수동 편집 금지 (보정은 projects.overrides.json, 재생성: node build-projects.mjs)
+// 생성: 2026-12-17 22:31Z · 수동 편집 금지 (보정은 projects.overrides.json, 재생성: node build-projects.mjs)
 const CC_PROJECTS = {
- "generatedAt": "2026-12-16 22:31Z",
+ "generatedAt": "2026-12-17 22:31Z",
  "roots": [
   "C:\\workspace",
   "C:\\Users\\my\\workspace"
  ],
- "ghSnapshot": "2026-12-16T21:03:22.817Z",
+ "ghSnapshot": "2026-12-17T21:03:24.909Z",
  "stages": [
   "intake",
   "repo_bootstrap",
@@ -44,7 +44,7 @@ const CC_PROJECTS = {
   "total": 87,
   "hidden": 26,
   "toss": 20,
-  "active30d": 18,
+  "active30d": 17,
   "tossWithBlockers": 12,
   "tossFromLaunchStatus": 17,
   "byCategory": {
@@ -82,26 +82,26 @@ const CC_PROJECTS = {
    "lang": "TeX",
    "branch": "main",
    "dirty": 2,
-   "lastCommit": "2026-12-17",
-   "lastActivity": "2026-12-17",
+   "lastCommit": "2026-12-18",
+   "lastActivity": "2026-12-18",
    "daysSince": 0,
    "gh": {
     "url": "https://github.com/mqzkim/hermes-shared-knowledge",
     "private": true,
-    "pushedAt": "2026-12-16",
+    "pushedAt": "2026-12-17",
     "openIssues": 0,
-    "commits30d": 419,
+    "commits30d": 418,
     "recent": [
      {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "message": "ops: refresh sena-1 telemetry metrics"
      },
      {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "message": "ops: refresh sena-1 telemetry metrics"
      },
      {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "message": "ops: refresh sena-1 telemetry metrics"
      }
     ],
@@ -131,16 +131,20 @@ const CC_PROJECTS = {
    "lang": "JavaScript",
    "branch": "master",
    "dirty": 7,
-   "lastCommit": "2026-12-16",
-   "lastActivity": "2026-12-16",
+   "lastCommit": "2026-12-17",
+   "lastActivity": "2026-12-17",
    "daysSince": 1,
    "gh": {
     "url": "https://github.com/mqzkim/command-center",
     "private": false,
-    "pushedAt": "2026-12-15",
+    "pushedAt": "2026-12-16",
     "openIssues": 0,
     "commits30d": 30,
     "recent": [
+     {
+      "date": "2026-12-16",
+      "message": "evolve-run: 2026-12-17 pipeline artifacts"
+     },
      {
       "date": "2026-12-15",
       "message": "evolve-run: 2026-12-16 pipeline artifacts"
@@ -148,10 +152,6 @@ const CC_PROJECTS = {
      {
       "date": "2026-12-14",
       "message": "evolve-run: 2026-12-15 pipeline artifacts"
-     },
-     {
-      "date": "2026-12-13",
-      "message": "evolve-run: 2026-12-14 pipeline artifacts"
      }
     ],
     "issueTitles": []
@@ -191,13 +191,13 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-11-06",
    "lastActivity": "2026-12-15",
-   "daysSince": 2,
+   "daysSince": 3,
    "gh": {
     "url": "https://github.com/mqzkim/llm-wiki",
     "private": true,
     "pushedAt": "2026-12-15",
     "openIssues": 0,
-    "commits30d": 126,
+    "commits30d": 123,
     "recent": [
      {
       "date": "2026-12-15",
@@ -256,7 +256,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-11-25",
    "lastActivity": "2026-11-25",
-   "daysSince": 22,
+   "daysSince": 23,
    "gh": {
     "url": "https://github.com/mqzkim/c-team-draft",
     "private": false,
@@ -294,7 +294,7 @@ const CC_PROJECTS = {
    "displayName": null,
    "desc": "Enterprise agent platform implementation and synthetic HR acceptance",
    "category": "harness-ai-infra",
-   "significance": 4,
+   "significance": 3,
    "hidden": false,
    "scaffold": false,
    "legacy": false,
@@ -305,13 +305,13 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-11-17",
    "lastActivity": "2026-11-17",
-   "daysSince": 30,
+   "daysSince": 31,
    "gh": {
     "url": "https://github.com/mqzkim/workday-agent-platform",
     "private": true,
     "pushedAt": "2026-11-17",
     "openIssues": 0,
-    "commits30d": 104,
+    "commits30d": 0,
     "recent": [
      {
       "date": "2026-11-17",
@@ -373,7 +373,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-12",
-   "daysSince": 96,
+   "daysSince": 97,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\daesin-meogeo\\.launch\\launch-status.json",
@@ -491,7 +491,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-11",
-   "daysSince": 97,
+   "daysSince": 98,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\upperant-daily\\.launch\\launch-status.json",
@@ -612,7 +612,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-11",
-   "daysSince": 97,
+   "daysSince": 98,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\haru-han-tem\\.launch\\launch-status.json",
@@ -735,7 +735,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-11",
-   "daysSince": 97,
+   "daysSince": 98,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\diamond-get\\.launch\\launch-status.json",
@@ -854,7 +854,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-11",
-   "daysSince": 97,
+   "daysSince": 98,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\ddasa\\.launch\\launch-status.json",
@@ -973,7 +973,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-08",
-   "daysSince": 100,
+   "daysSince": 101,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\pet-rock\\.launch\\launch-status.json",
@@ -1092,7 +1092,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-08",
-   "daysSince": 100,
+   "daysSince": 101,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\coffee-cant-wait\\.launch\\launch-status.json",
@@ -1214,7 +1214,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-09-07",
-   "daysSince": 101,
+   "daysSince": 102,
    "gh": null,
    "toss": {
     "source": "C:\\Users\\my\\workspace\\ait-local-runner-20260912\\apps\\croco-fishing\\.launch\\launch-status.json",
@@ -1572,7 +1572,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1609,7 +1609,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1646,7 +1646,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1683,7 +1683,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1713,7 +1713,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1750,7 +1750,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1786,7 +1786,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1816,7 +1816,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1853,7 +1853,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1881,7 +1881,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1918,7 +1918,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1955,7 +1955,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -1983,7 +1983,7 @@ const CC_PROJECTS = {
    "dirty": 34,
    "lastCommit": "2026-12-05",
    "lastActivity": "2026-12-05",
-   "daysSince": 12,
+   "daysSince": 13,
    "gh": null,
    "toss": null,
    "links": {
@@ -2011,7 +2011,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-11-22",
    "lastActivity": "2026-11-22",
-   "daysSince": 25,
+   "daysSince": 26,
    "gh": null,
    "toss": null,
    "links": {
@@ -2039,7 +2039,7 @@ const CC_PROJECTS = {
    "dirty": 3,
    "lastCommit": "2026-10-19",
    "lastActivity": "2026-10-19",
-   "daysSince": 59,
+   "daysSince": 60,
    "gh": null,
    "toss": null,
    "links": {
@@ -2069,7 +2069,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-29",
    "lastActivity": "2026-09-13",
-   "daysSince": 95,
+   "daysSince": 96,
    "gh": {
     "url": "https://github.com/mqzkim/today-task",
     "private": true,
@@ -2203,7 +2203,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-28",
    "lastActivity": "2026-09-13",
-   "daysSince": 95,
+   "daysSince": 96,
    "gh": {
     "url": "https://github.com/mqzkim/nailmap",
     "private": true,
@@ -2341,7 +2341,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-09-12",
    "lastActivity": "2026-09-13",
-   "daysSince": 95,
+   "daysSince": 96,
    "gh": {
     "url": "https://github.com/mqzkim/app-in-toss",
     "private": true,
@@ -2442,7 +2442,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-15",
    "lastActivity": "2026-09-12",
-   "daysSince": 96,
+   "daysSince": 97,
    "gh": {
     "url": "https://github.com/mqzkim/seoul-house-from-space",
     "private": true,
@@ -2578,7 +2578,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-09-11",
    "lastActivity": "2026-09-11",
-   "daysSince": 97,
+   "daysSince": 98,
    "gh": null,
    "toss": null,
    "links": {
@@ -2606,7 +2606,7 @@ const CC_PROJECTS = {
    "dirty": 1,
    "lastCommit": "2026-08-23",
    "lastActivity": "2026-08-23",
-   "daysSince": 116,
+   "daysSince": 117,
    "gh": {
     "url": "https://github.com/mqzkim/subway-timer",
     "private": true,
@@ -2734,7 +2734,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-28",
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/bamti-translator",
     "private": true,
@@ -2890,7 +2890,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-08-19",
    "lastActivity": "2026-08-19",
-   "daysSince": 120,
+   "daysSince": 121,
    "gh": {
     "url": "https://github.com/mqzkim/naeheunjeok",
     "private": true,
@@ -3041,7 +3041,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-08-11",
    "lastActivity": "2026-08-11",
-   "daysSince": 128,
+   "daysSince": 129,
    "gh": {
     "url": "https://github.com/mqzkim/kid-cheer-call",
     "private": true,
@@ -3176,7 +3176,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-08-03",
    "lastActivity": "2026-08-03",
-   "daysSince": 136,
+   "daysSince": 137,
    "gh": {
     "url": "https://github.com/mqzkim/eomma-choiae",
     "private": true,
@@ -3309,7 +3309,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-26",
    "lastActivity": "2026-07-26",
-   "daysSince": 144,
+   "daysSince": 145,
    "gh": null,
    "toss": null,
    "links": {
@@ -3337,7 +3337,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-15",
    "lastActivity": "2026-07-15",
-   "daysSince": 155,
+   "daysSince": 156,
    "gh": {
     "url": "https://github.com/mqzkim/conclusion-card",
     "private": true,
@@ -3472,7 +3472,7 @@ const CC_PROJECTS = {
    "dirty": 2,
    "lastCommit": "2026-07-11",
    "lastActivity": "2026-07-11",
-   "daysSince": 159,
+   "daysSince": 160,
    "gh": null,
    "toss": null,
    "links": {
@@ -3507,7 +3507,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-07-06",
-   "daysSince": 164,
+   "daysSince": 165,
    "gh": {
     "url": "https://github.com/mqzkim/diamond-gather",
     "private": true,
@@ -3570,7 +3570,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-07-06",
-   "daysSince": 164,
+   "daysSince": 165,
    "gh": {
     "url": "https://github.com/mqzkim/coffee",
     "private": true,
@@ -3645,7 +3645,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-05",
    "lastActivity": "2026-07-05",
-   "daysSince": 165,
+   "daysSince": 166,
    "gh": null,
    "toss": null,
    "links": {
@@ -3685,7 +3685,7 @@ const CC_PROJECTS = {
    "dirty": 2,
    "lastCommit": "2026-05-08",
    "lastActivity": "2026-05-08",
-   "daysSince": 223,
+   "daysSince": 224,
    "gh": {
     "url": "https://github.com/mqzkim/korean-review-tone-kit",
     "private": true,
@@ -3735,7 +3735,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-05-02",
-   "daysSince": 229,
+   "daysSince": 230,
    "gh": {
     "url": "https://github.com/mqzkim/tradingagents-sena-trader",
     "private": true,
@@ -3787,7 +3787,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-05-02",
    "lastActivity": "2026-05-02",
-   "daysSince": 229,
+   "daysSince": 230,
    "gh": {
     "url": "https://github.com/mqzkim/og-image-api",
     "private": true,
@@ -3843,7 +3843,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-04-23",
-   "daysSince": 238,
+   "daysSince": 239,
    "gh": {
     "url": "https://github.com/mqzkim/claude-max-codex-setup",
     "private": false,
@@ -3887,7 +3887,7 @@ const CC_PROJECTS = {
    "dirty": 10,
    "lastCommit": "2026-04-17",
    "lastActivity": "2026-04-17",
-   "daysSince": 244,
+   "daysSince": 245,
    "gh": {
     "url": "https://github.com/mqzkim/short_youtube",
     "private": true,
@@ -3936,7 +3936,7 @@ const CC_PROJECTS = {
    "dirty": 6,
    "lastCommit": "2026-04-16",
    "lastActivity": "2026-04-16",
-   "daysSince": 245,
+   "daysSince": 246,
    "gh": {
     "url": "https://github.com/mqzkim/helix-co",
     "private": true,
@@ -3994,7 +3994,7 @@ const CC_PROJECTS = {
    "dirty": 9,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-16",
-   "daysSince": 245,
+   "daysSince": 246,
    "gh": {
     "url": "https://github.com/mqzkim/harness-infra",
     "private": true,
@@ -4052,7 +4052,7 @@ const CC_PROJECTS = {
    "dirty": 1,
    "lastCommit": "2026-04-16",
    "lastActivity": "2026-04-16",
-   "daysSince": 245,
+   "daysSince": 246,
    "gh": null,
    "toss": null,
    "links": {
@@ -4087,7 +4087,7 @@ const CC_PROJECTS = {
    "dirty": 2,
    "lastCommit": "2026-04-15",
    "lastActivity": "2026-04-15",
-   "daysSince": 246,
+   "daysSince": 247,
    "gh": null,
    "toss": null,
    "links": {
@@ -4119,7 +4119,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-15",
    "lastActivity": "2026-04-15",
-   "daysSince": 246,
+   "daysSince": 247,
    "gh": null,
    "toss": null,
    "links": {
@@ -4147,7 +4147,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-15",
    "lastActivity": "2026-04-15",
-   "daysSince": 246,
+   "daysSince": 247,
    "gh": null,
    "toss": null,
    "links": {
@@ -4184,7 +4184,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-14",
    "lastActivity": "2026-04-14",
-   "daysSince": 247,
+   "daysSince": 248,
    "gh": null,
    "toss": null,
    "links": {
@@ -4212,7 +4212,7 @@ const CC_PROJECTS = {
    "dirty": 9,
    "lastCommit": "2026-04-13",
    "lastActivity": "2026-04-13",
-   "daysSince": 248,
+   "daysSince": 249,
    "gh": null,
    "toss": null,
    "links": {
@@ -4249,7 +4249,7 @@ const CC_PROJECTS = {
    "dirty": 10,
    "lastCommit": "2026-04-13",
    "lastActivity": "2026-04-13",
-   "daysSince": 248,
+   "daysSince": 249,
    "gh": {
     "url": "https://github.com/mqzkim/llm-lean-startup",
     "private": false,
@@ -4307,7 +4307,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-10",
    "lastActivity": "2026-04-10",
-   "daysSince": 251,
+   "daysSince": 252,
    "gh": null,
    "toss": null,
    "links": {
@@ -4344,7 +4344,7 @@ const CC_PROJECTS = {
    "dirty": 47,
    "lastCommit": "2026-04-10",
    "lastActivity": "2026-04-10",
-   "daysSince": 251,
+   "daysSince": 252,
    "gh": null,
    "toss": null,
    "links": {
@@ -4377,7 +4377,7 @@ const CC_PROJECTS = {
    "dirty": 5,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4414,7 +4414,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4450,7 +4450,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4487,7 +4487,7 @@ const CC_PROJECTS = {
    "dirty": 1,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4524,7 +4524,7 @@ const CC_PROJECTS = {
    "dirty": 22,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4561,7 +4561,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4598,7 +4598,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4635,7 +4635,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-09",
    "lastActivity": "2026-04-09",
-   "daysSince": 252,
+   "daysSince": 253,
    "gh": null,
    "toss": null,
    "links": {
@@ -4671,7 +4671,7 @@ const CC_PROJECTS = {
    "dirty": 9,
    "lastCommit": "2026-04-08",
    "lastActivity": "2026-04-08",
-   "daysSince": 253,
+   "daysSince": 254,
    "gh": null,
    "toss": null,
    "links": {
@@ -4708,7 +4708,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-08",
    "lastActivity": "2026-04-08",
-   "daysSince": 253,
+   "daysSince": 254,
    "gh": null,
    "toss": null,
    "links": {
@@ -4745,7 +4745,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-07",
    "lastActivity": "2026-04-07",
-   "daysSince": 254,
+   "daysSince": 255,
    "gh": null,
    "toss": null,
    "links": {
@@ -4782,7 +4782,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-07",
    "lastActivity": "2026-04-07",
-   "daysSince": 254,
+   "daysSince": 255,
    "gh": null,
    "toss": null,
    "links": {
@@ -4819,7 +4819,7 @@ const CC_PROJECTS = {
    "dirty": 23,
    "lastCommit": "2026-04-07",
    "lastActivity": "2026-04-07",
-   "daysSince": 254,
+   "daysSince": 255,
    "gh": null,
    "toss": null,
    "links": {
@@ -4859,7 +4859,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-07",
    "lastActivity": "2026-04-07",
-   "daysSince": 254,
+   "daysSince": 255,
    "gh": null,
    "toss": null,
    "links": {
@@ -4896,7 +4896,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-06",
    "lastActivity": "2026-04-06",
-   "daysSince": 255,
+   "daysSince": 256,
    "gh": null,
    "toss": null,
    "links": {
@@ -4933,7 +4933,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-03",
    "lastActivity": "2026-04-03",
-   "daysSince": 258,
+   "daysSince": 259,
    "gh": null,
    "toss": null,
    "links": {
@@ -4969,7 +4969,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-01",
    "lastActivity": "2026-04-01",
-   "daysSince": 260,
+   "daysSince": 261,
    "gh": null,
    "toss": null,
    "links": {
@@ -4997,7 +4997,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5030,7 +5030,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5067,7 +5067,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5103,7 +5103,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5140,7 +5140,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5177,7 +5177,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-30",
    "lastActivity": "2026-03-30",
-   "daysSince": 262,
+   "daysSince": 263,
    "gh": null,
    "toss": null,
    "links": {
@@ -5211,7 +5211,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-03-18",
    "lastActivity": "2026-03-18",
-   "daysSince": 274,
+   "daysSince": 275,
    "gh": null,
    "toss": null,
    "links": {
@@ -5248,7 +5248,7 @@ const CC_PROJECTS = {
    "dirty": 39,
    "lastCommit": "2026-03-06",
    "lastActivity": "2026-03-06",
-   "daysSince": 286,
+   "daysSince": 287,
    "gh": null,
    "toss": null,
    "links": {
@@ -5280,7 +5280,7 @@ const CC_PROJECTS = {
    "dirty": 7,
    "lastCommit": "2026-02-06",
    "lastActivity": "2026-02-06",
-   "daysSince": 314,
+   "daysSince": 315,
    "gh": null,
    "toss": null,
    "links": {
@@ -5317,7 +5317,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2025-07-22",
    "lastActivity": "2025-07-22",
-   "daysSince": 513,
+   "daysSince": 514,
    "gh": null,
    "toss": null,
    "links": {
@@ -5354,7 +5354,7 @@ const CC_PROJECTS = {
    "dirty": 3,
    "lastCommit": "2026-09-12",
    "lastActivity": "2026-09-12",
-   "daysSince": 96,
+   "daysSince": 97,
    "gh": {
     "url": "https://github.com/mqzkim/helix-space",
     "private": true,
@@ -5408,7 +5408,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-09-12",
    "lastActivity": "2026-09-12",
-   "daysSince": 96,
+   "daysSince": 97,
    "gh": {
     "url": "https://github.com/mqzkim/cafe-review-reply-generator",
     "private": true,
@@ -5464,7 +5464,7 @@ const CC_PROJECTS = {
    "dirty": 1,
    "lastCommit": "2026-08-23",
    "lastActivity": "2026-08-23",
-   "daysSince": 116,
+   "daysSince": 117,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck",
     "private": true,
@@ -5517,7 +5517,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck-gtest-fe1e2bc1",
     "private": true,
@@ -5563,7 +5563,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck-gtest-0a2ab922",
     "private": true,
@@ -5609,7 +5609,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck-gtest-165ccf97",
     "private": true,
@@ -5655,7 +5655,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck-gtest-smoke",
     "private": true,
@@ -5705,7 +5705,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/launch-deck-gtest-4c3f5fea",
     "private": true,
@@ -5753,7 +5753,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-08-22",
    "lastActivity": "2026-08-22",
-   "daysSince": 117,
+   "daysSince": 118,
    "gh": {
     "url": "https://github.com/mqzkim/agent-factory",
     "private": true,
@@ -5811,7 +5811,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-27",
    "lastActivity": "2026-07-27",
-   "daysSince": 143,
+   "daysSince": 144,
    "gh": {
     "url": "https://github.com/mqzkim/nail-map",
     "private": true,
@@ -5852,7 +5852,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-07-12",
    "lastActivity": "2026-07-12",
-   "daysSince": 158,
+   "daysSince": 159,
    "gh": {
     "url": "https://github.com/mqzkim/seoul-house-from-space-support",
     "private": false,
@@ -5893,7 +5893,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-05-03",
    "lastActivity": "2026-05-03",
-   "daysSince": 228,
+   "daysSince": 229,
    "gh": {
     "url": "https://github.com/mqzkim/hermes-agent",
     "private": false,
@@ -5929,7 +5929,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-05-02",
-   "daysSince": 229,
+   "daysSince": 230,
    "gh": {
     "url": "https://github.com/mqzkim/mqzkim.github.io",
     "private": false,
@@ -5979,7 +5979,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-05-01",
-   "daysSince": 230,
+   "daysSince": 231,
    "gh": {
     "url": "https://github.com/mqzkim/hermes-agent-board",
     "private": true,
@@ -6029,7 +6029,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-04-30",
-   "daysSince": 231,
+   "daysSince": 232,
    "gh": {
     "url": "https://github.com/mqzkim/tuist",
     "private": false,
@@ -6066,7 +6066,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-19",
    "lastActivity": "2026-04-19",
-   "daysSince": 242,
+   "daysSince": 243,
    "gh": {
     "url": "https://github.com/mqzkim/beautify-me",
     "private": true,
@@ -6113,7 +6113,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-04-18",
-   "daysSince": 243,
+   "daysSince": 244,
    "gh": {
     "url": "https://github.com/mqzkim/llm-usage",
     "private": true,
@@ -6159,7 +6159,7 @@ const CC_PROJECTS = {
    "dirty": null,
    "lastCommit": null,
    "lastActivity": "2026-04-18",
-   "daysSince": 243,
+   "daysSince": 244,
    "gh": {
     "url": "https://github.com/mqzkim/roastsmysite",
     "private": true,
@@ -6211,7 +6211,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-18",
    "lastActivity": "2026-04-18",
-   "daysSince": 243,
+   "daysSince": 244,
    "gh": {
     "url": "https://github.com/mqzkim/briefme",
     "private": true,
@@ -6265,7 +6265,7 @@ const CC_PROJECTS = {
    "dirty": 7,
    "lastCommit": "2026-04-16",
    "lastActivity": "2026-04-16",
-   "daysSince": 245,
+   "daysSince": 246,
    "gh": {
     "url": "https://github.com/mqzkim/community-growth-hacker",
     "private": true,
@@ -6315,7 +6315,7 @@ const CC_PROJECTS = {
    "dirty": 0,
    "lastCommit": "2026-04-13",
    "lastActivity": "2026-04-13",
-   "daysSince": 248,
+   "daysSince": 249,
    "gh": {
     "url": "https://github.com/mqzkim/gst",
     "private": true,
