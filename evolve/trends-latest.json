@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:30:54.610Z",
+ "generatedAt": "2026-12-20T22:30:54.744Z",
  "minStars": 500,
  "minStarsRecent": 300,
  "queries": [
@@ -31,17 +31,17 @@
   "llm agent orchestration",
   "mcp server"
  ],
- "scanned": 234,
+ "scanned": 235,
  "dedup": {
   "wikiCatalog": 3,
-  "alreadySeen": 147
+  "alreadySeen": 144
  },
  "candidates": [
   {
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "fullName": "koala73/worldmonitor",
-   "stargazersCount": 95731,
-   "updatedAt": "2026-12-19T22:20:39Z",
+   "stargazersCount": 95867,
+   "updatedAt": "2026-12-20T22:14:12Z",
    "url": "https://github.com/koala73/worldmonitor",
    "labels": [
     "mcp"
@@ -51,8 +51,8 @@
   {
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "fullName": "sickn33/agentic-awesome-skills",
-   "stargazersCount": 52115,
-   "updatedAt": "2026-12-19T22:27:38Z",
+   "stargazersCount": 52718,
+   "updatedAt": "2026-12-20T22:24:00Z",
    "url": "https://github.com/sickn33/agentic-awesome-skills",
    "labels": [
     "skills"
@@ -62,8 +62,8 @@
   {
    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
    "fullName": "VoltAgent/claude-code-skills",
-   "stargazersCount": 38237,
-   "updatedAt": "2026-12-19T21:31:16Z",
+   "stargazersCount": 38343,
+   "updatedAt": "2026-12-20T22:23:42Z",
    "url": "https://github.com/VoltAgent/claude-code-skills",
    "labels": [
     "skills"
@@ -73,8 +73,8 @@
   {
    "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
    "fullName": "DayuanJiang/next-ai-draw-io",
-   "stargazersCount": 37631,
-   "updatedAt": "2026-12-19T21:50:17Z",
+   "stargazersCount": 37640,
+   "updatedAt": "2026-12-20T18:20:34Z",
    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
    "labels": [
     "mcp"
@@ -84,8 +84,8 @@
   {
    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "fullName": "wrong-nebula/sculta",
-   "stargazersCount": 33123,
-   "updatedAt": "2026-12-19T22:28:03Z",
+   "stargazersCount": 33995,
+   "updatedAt": "2026-12-20T22:30:32Z",
    "url": "https://github.com/wrong-nebula/sculta",
    "labels": [
     "mcp"
@@ -95,8 +95,8 @@
   {
    "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
    "fullName": "xerj-org/xerj",
-   "stargazersCount": 27656,
-   "updatedAt": "2026-12-19T22:21:42Z",
+   "stargazersCount": 27895,
+   "updatedAt": "2026-12-20T21:58:57Z",
    "url": "https://github.com/xerj-org/xerj",
    "labels": [
     "mcp"
@@ -106,8 +106,8 @@
   {
    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
    "fullName": "zhouxiaoka/autoclip",
-   "stargazersCount": 24601,
-   "updatedAt": "2026-12-19T22:03:56Z",
+   "stargazersCount": 24697,
+   "updatedAt": "2026-12-20T22:21:37Z",
    "url": "https://github.com/zhouxiaoka/autoclip",
    "labels": [
     "mcp"
@@ -117,8 +117,8 @@
   {
    "description": "MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance",
    "fullName": "czlonkowski/n8n-mcp",
-   "stargazersCount": 23427,
-   "updatedAt": "2026-12-19T21:50:14Z",
+   "stargazersCount": 23435,
+   "updatedAt": "2026-12-20T21:56:36Z",
    "url": "https://github.com/czlonkowski/n8n-mcp",
    "labels": [
     "mcp"
@@ -128,8 +128,8 @@
   {
    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
    "fullName": "kajisho5/ffmpeg-skill",
-   "stargazersCount": 17893,
-   "updatedAt": "2026-12-19T22:22:43Z",
+   "stargazersCount": 18116,
+   "updatedAt": "2026-12-20T22:16:56Z",
    "url": "https://github.com/kajisho5/ffmpeg-skill",
    "labels": [
     "mcp"
@@ -139,8 +139,8 @@
   {
    "description": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
    "fullName": "liketrek/TREK",
-   "stargazersCount": 16441,
-   "updatedAt": "2026-12-19T19:02:17Z",
+   "stargazersCount": 16469,
+   "updatedAt": "2026-12-20T22:00:04Z",
    "url": "https://github.com/liketrek/TREK",
    "labels": [
     "mcp"
@@ -150,8 +150,8 @@
   {
    "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
    "fullName": "ccfos/nightingale",
-   "stargazersCount": 13590,
-   "updatedAt": "2026-12-19T02:19:45Z",
+   "stargazersCount": 13591,
+   "updatedAt": "2026-12-20T02:34:58Z",
    "url": "https://github.com/ccfos/nightingale",
    "labels": [
     "mcp"
@@ -161,8 +161,8 @@
   {
    "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
    "fullName": "patch-gg/pixelfx",
-   "stargazersCount": 13335,
-   "updatedAt": "2026-12-19T22:27:31Z",
+   "stargazersCount": 13446,
+   "updatedAt": "2026-12-20T21:23:45Z",
    "url": "https://github.com/patch-gg/pixelfx",
    "labels": [
     "skills"
@@ -172,8 +172,8 @@
   {
    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
    "fullName": "doorlessai/stickman-video-director",
-   "stargazersCount": 12725,
-   "updatedAt": "2026-12-19T22:27:20Z",
+   "stargazersCount": 12864,
+   "updatedAt": "2026-12-20T21:58:58Z",
    "url": "https://github.com/doorlessai/stickman-video-director",
    "labels": [
     "skills"
@@ -183,8 +183,8 @@
   {
    "description": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
    "fullName": "mobile-next/mobile-mcp",
-   "stargazersCount": 11467,
-   "updatedAt": "2026-12-19T20:54:03Z",
+   "stargazersCount": 11479,
+   "updatedAt": "2026-12-20T19:59:54Z",
    "url": "https://github.com/mobile-next/mobile-mcp",
    "labels": [
     "mcp"
@@ -192,21 +192,10 @@
    "query": "mcp server"
   },
   {
-   "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-   "fullName": "zai-org/ZCode",
-   "stargazersCount": 9235,
-   "updatedAt": "2026-12-19T20:29:15Z",
-   "url": "https://github.com/zai-org/ZCode",
-   "labels": [
-    "harness"
-   ],
-   "query": "coding agent harness"
-  },
-  {
    "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
    "fullName": "beenuar/AiSOC",
-   "stargazersCount": 9201,
-   "updatedAt": "2026-12-19T21:43:50Z",
+   "stargazersCount": 9247,
+   "updatedAt": "2026-12-20T22:28:54Z",
    "url": "https://github.com/beenuar/AiSOC",
    "labels": [
     "mcp"
@@ -214,10 +203,21 @@
    "query": "mcp server (updated)"
   },
   {
+   "description": "Z.ai's coding agent harness. Powerful, intelligent, extensible.",
+   "fullName": "zai-org/ZCode",
+   "stargazersCount": 9242,
+   "updatedAt": "2026-12-20T18:49:29Z",
+   "url": "https://github.com/zai-org/ZCode",
+   "labels": [
+    "harness"
+   ],
+   "query": "coding agent harness"
+  },
+  {
    "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
    "fullName": "google-research/paper-orchestra",
-   "stargazersCount": 7904,
-   "updatedAt": "2026-12-19T22:24:20Z",
+   "stargazersCount": 8002,
+   "updatedAt": "2026-12-20T22:23:00Z",
    "url": "https://github.com/google-research/paper-orchestra",
    "labels": [
     "orchestration"
@@ -225,21 +225,10 @@
    "query": "multi-agent framework"
   },
   {
-   "description": "Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.",
-   "fullName": "btraceio/btrace",
-   "stargazersCount": 6000,
-   "updatedAt": "2026-12-19T07:48:49Z",
-   "url": "https://github.com/btraceio/btrace",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
    "description": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
    "fullName": "elvarofficial/teardown",
-   "stargazersCount": 5322,
-   "updatedAt": "2026-12-19T21:53:17Z",
+   "stargazersCount": 5346,
+   "updatedAt": "2026-12-20T21:42:56Z",
    "url": "https://github.com/elvarofficial/teardown",
    "labels": [
     "skills"
@@ -249,8 +238,8 @@
   {
    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
    "fullName": "scenario-labs/skills",
-   "stargazersCount": 5169,
-   "updatedAt": "2026-12-19T21:53:54Z",
+   "stargazersCount": 5285,
+   "updatedAt": "2026-12-20T21:52:16Z",
    "url": "https://github.com/scenario-labs/skills",
    "labels": [
     "skills"
@@ -260,8 +249,8 @@
   {
    "description": "基于Selkies的Linux网页版微信/QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。",
    "fullName": "nickrunning/wechat-selkies",
-   "stargazersCount": 5147,
-   "updatedAt": "2026-12-19T19:23:33Z",
+   "stargazersCount": 5156,
+   "updatedAt": "2026-12-20T16:43:07Z",
    "url": "https://github.com/nickrunning/wechat-selkies",
    "labels": [
     "skills"
@@ -271,8 +260,8 @@
   {
    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
    "fullName": "NVIDIA/SkillEvaluator",
-   "stargazersCount": 5056,
-   "updatedAt": "2026-12-19T18:53:22Z",
+   "stargazersCount": 5066,
+   "updatedAt": "2026-12-20T18:21:38Z",
    "url": "https://github.com/NVIDIA/SkillEvaluator",
    "labels": [
     "skills"
@@ -280,21 +269,10 @@
    "query": "ai agent skills"
   },
   {
-   "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
-   "fullName": "dembrandt/dembrandt",
-   "stargazersCount": 4333,
-   "updatedAt": "2026-12-19T17:00:15Z",
-   "url": "https://github.com/dembrandt/dembrandt",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
    "description": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
    "fullName": "NiazMorshed2007/reanimate",
-   "stargazersCount": 4119,
-   "updatedAt": "2026-12-19T21:40:09Z",
+   "stargazersCount": 4161,
+   "updatedAt": "2026-12-20T22:25:43Z",
    "url": "https://github.com/NiazMorshed2007/reanimate",
    "labels": [
     "skills"
@@ -302,21 +280,10 @@
    "query": "claude code skills"
   },
   {
-   "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
-   "fullName": "strelov1/freehire",
-   "stargazersCount": 4061,
-   "updatedAt": "2026-12-19T18:46:11Z",
-   "url": "https://github.com/strelov1/freehire",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
    "description": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits.",
    "fullName": "AlphaGBM/skills",
-   "stargazersCount": 3458,
-   "updatedAt": "2026-12-19T18:41:43Z",
+   "stargazersCount": 3474,
+   "updatedAt": "2026-12-20T18:31:28Z",
    "url": "https://github.com/AlphaGBM/skills",
    "labels": [
     "skills"
@@ -326,13 +293,24 @@
   {
    "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
    "fullName": "artemnovitckii/claude-animation-skills",
-   "stargazersCount": 3277,
-   "updatedAt": "2026-12-19T22:16:17Z",
+   "stargazersCount": 3380,
+   "updatedAt": "2026-12-20T22:06:39Z",
    "url": "https://github.com/artemnovitckii/claude-animation-skills",
    "labels": [
     "skills"
    ],
    "query": "claude code skills"
+  },
+  {
+   "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+   "fullName": "crbnos/carbon",
+   "stargazersCount": 2914,
+   "updatedAt": "2026-12-20T21:19:09Z",
+   "url": "https://github.com/crbnos/carbon",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
   },
   {
    "description": "The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authentication and testing. MIT licensed, no longer maintained. Active development continues as the commercial Vuesion on Nuxt 4 with workspaces, billing and AI agent skills.",
@@ -348,8 +326,8 @@
   {
    "description": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.",
    "fullName": "EricJujianZou/rederive",
-   "stargazersCount": 2662,
-   "updatedAt": "2026-12-19T22:26:13Z",
+   "stargazersCount": 2683,
+   "updatedAt": "2026-12-20T20:16:44Z",
    "url": "https://github.com/EricJujianZou/rederive",
    "labels": [
     "skills"
@@ -368,21 +346,10 @@
    "query": "multi-agent framework"
   },
   {
-   "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
-   "fullName": "ffroliva/gflow-cli",
-   "stargazersCount": 2420,
-   "updatedAt": "2026-12-19T21:45:27Z",
-   "url": "https://github.com/ffroliva/gflow-cli",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
    "description": "Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice, MCP, local LLMs (Ollama). BYOK, 26 providers. No Docker, no terminal.",
    "fullName": "skalesapp/skales",
-   "stargazersCount": 2255,
-   "updatedAt": "2026-12-19T14:39:05Z",
+   "stargazersCount": 2257,
+   "updatedAt": "2026-12-20T17:22:53Z",
    "url": "https://github.com/skalesapp/skales",
    "labels": [
     "harness"
@@ -392,8 +359,8 @@
   {
    "description": "",
    "fullName": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
-   "stargazersCount": 2195,
-   "updatedAt": "2026-12-19T08:11:45Z",
+   "stargazersCount": 2198,
+   "updatedAt": "2026-12-20T18:32:28Z",
    "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
    "labels": [
     "skills"
@@ -401,10 +368,21 @@
    "query": "claude code plugin"
   },
   {
+   "description": "The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more.",
+   "fullName": "agentset-ai/agentset",
+   "stargazersCount": 2139,
+   "updatedAt": "2026-12-20T20:06:06Z",
+   "url": "https://github.com/agentset-ai/agentset",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
+  },
+  {
    "description": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.",
    "fullName": "OpenOSINT/OpenOSINT",
-   "stargazersCount": 2115,
-   "updatedAt": "2026-12-19T16:40:46Z",
+   "stargazersCount": 2117,
+   "updatedAt": "2026-12-20T21:14:39Z",
    "url": "https://github.com/OpenOSINT/OpenOSINT",
    "labels": [
     "skills"
@@ -412,11 +390,11 @@
    "query": "claude code plugin"
   },
   {
-   "description": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 873 data APIs across 121 platforms, from $0.56/1K calls. For Claude Code, Cursor, Codex.",
-   "fullName": "everyinfra/everyinfra-agent-plugins",
-   "stargazersCount": 1966,
-   "updatedAt": "2026-12-19T21:43:25Z",
-   "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
+   "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+   "fullName": "vshulcz/deja-vu",
+   "stargazersCount": 1958,
+   "updatedAt": "2026-12-20T22:25:23Z",
+   "url": "https://github.com/vshulcz/deja-vu",
    "labels": [
     "mcp"
    ],
@@ -425,8 +403,8 @@
   {
    "description": "When Claude keeps giving you bad answers, make 100 versions of it fight to the death. Same task, 100 different strategies, a bracket, one answer left. Free Claude Code skill.",
    "fullName": "Jakeschincariol/arena-skill",
-   "stargazersCount": 1781,
-   "updatedAt": "2026-12-19T17:51:46Z",
+   "stargazersCount": 1788,
+   "updatedAt": "2026-12-20T13:35:18Z",
    "url": "https://github.com/Jakeschincariol/arena-skill",
    "labels": [
     "skills"
@@ -436,8 +414,8 @@
   {
    "description": "Claude Code skills that take a founder from idea to a live Claude Managed Agent: interview, scope a v0, launch in their own account, grade it, iterate, and schedule it",
    "fullName": "anthropics/launch-your-agent",
-   "stargazersCount": 1754,
-   "updatedAt": "2026-12-19T19:19:27Z",
+   "stargazersCount": 1756,
+   "updatedAt": "2026-12-20T18:06:12Z",
    "url": "https://github.com/anthropics/launch-your-agent",
    "labels": [
     "skills"
@@ -447,8 +425,8 @@
   {
    "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
    "fullName": "TubeLabHQ/youtube-research-skills",
-   "stargazersCount": 1634,
-   "updatedAt": "2026-12-19T20:59:34Z",
+   "stargazersCount": 1680,
+   "updatedAt": "2026-12-20T21:09:04Z",
    "url": "https://github.com/TubeLabHQ/youtube-research-skills",
    "labels": [
     "skills"
@@ -458,8 +436,8 @@
   {
    "description": "A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA pass. Distilled from 127 shipped dashboards.",
    "fullName": "abdiraimov-otabek/dashboard-design-skill",
-   "stargazersCount": 1614,
-   "updatedAt": "2026-12-19T21:49:19Z",
+   "stargazersCount": 1623,
+   "updatedAt": "2026-12-20T20:20:07Z",
    "url": "https://github.com/abdiraimov-otabek/dashboard-design-skill",
    "labels": [
     "skills"
@@ -467,10 +445,21 @@
    "query": "claude code skills"
   },
   {
+   "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+   "fullName": "21stware/bowel",
+   "stargazersCount": 1575,
+   "updatedAt": "2026-12-20T17:46:48Z",
+   "url": "https://github.com/21stware/bowel",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
+  },
+  {
    "description": "A comprehensive collection of Claude Code skills for modern web development, specializing in 3D graphics, animation, and interactive web experiences.",
    "fullName": "freshtechbro/claudedesignskills",
-   "stargazersCount": 1570,
-   "updatedAt": "2026-12-19T21:42:17Z",
+   "stargazersCount": 1572,
+   "updatedAt": "2026-12-20T09:32:24Z",
    "url": "https://github.com/freshtechbro/claudedesignskills",
    "labels": [
     "skills"
@@ -480,8 +469,8 @@
   {
    "description": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review. Works with Claude Code, Codex, and other skill-compatible agents.",
    "fullName": "dzhng/skills",
-   "stargazersCount": 1546,
-   "updatedAt": "2026-12-19T20:37:46Z",
+   "stargazersCount": 1547,
+   "updatedAt": "2026-12-20T06:06:24Z",
    "url": "https://github.com/dzhng/skills",
    "labels": [
     "skills"
@@ -491,13 +480,24 @@
   {
    "description": "Claude Code skill kit for premium AI-assisted business videos: independent critic loop, motion principles from 28 launch films, quality bar, sound design, business offers, Three.js patterns, scripts",
    "fullName": "echris6/motion-video-kit",
-   "stargazersCount": 1532,
-   "updatedAt": "2026-12-19T06:12:29Z",
+   "stargazersCount": 1536,
+   "updatedAt": "2026-12-20T22:23:59Z",
    "url": "https://github.com/echris6/motion-video-kit",
    "labels": [
     "skills"
    ],
    "query": "claude code skills"
+  },
+  {
+   "description": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.",
+   "fullName": "chen9965/shift",
+   "stargazersCount": 1391,
+   "updatedAt": "2026-12-20T22:15:06Z",
+   "url": "https://github.com/chen9965/shift",
+   "labels": [
+    "harness"
+   ],
+   "query": "coding agent harness"
   },
   {
    "description": "Therapy for AI agents that forget your rules, invent functions and fake 'all tests pass'. A Claude Code skill built on how clinicians treat schizophrenia.",
@@ -513,8 +513,8 @@
   {
    "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
    "fullName": "erkamyaman/safe-anything",
-   "stargazersCount": 1313,
-   "updatedAt": "2026-12-19T21:07:09Z",
+   "stargazersCount": 1330,
+   "updatedAt": "2026-12-20T18:34:25Z",
    "url": "https://github.com/erkamyaman/safe-anything",
    "labels": [
     "skills"
@@ -522,10 +522,32 @@
    "query": "claude code plugin"
   },
   {
+   "description": "Open WebGL2/WebGPU 3D engine and MCP server for AI agents",
+   "fullName": "codepawl/crucible",
+   "stargazersCount": 1231,
+   "updatedAt": "2026-12-20T19:47:55Z",
+   "url": "https://github.com/codepawl/crucible",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
+  },
+  {
+   "description": "MCP server and CLI tool for searching and downloading documents from Anna's Archive",
+   "fullName": "iosifache/annas-mcp",
+   "stargazersCount": 1181,
+   "updatedAt": "2026-12-20T16:54:39Z",
+   "url": "https://github.com/iosifache/annas-mcp",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
+  },
+  {
    "description": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
    "fullName": "AgriciDaniel/claude-youtube",
-   "stargazersCount": 1087,
-   "updatedAt": "2026-12-19T20:01:24Z",
+   "stargazersCount": 1101,
+   "updatedAt": "2026-12-20T20:56:58Z",
    "url": "https://github.com/AgriciDaniel/claude-youtube",
    "labels": [
     "skills"
@@ -546,8 +568,8 @@
   {
    "description": "Turn any SVG into a professional 60 fps animation. A Claude Code skill that brings anything drawn to life: live faces, full-body acting and whole scenes, in React Native and SwiftUI.",
    "fullName": "rossark0/rossark-motion-skill",
-   "stargazersCount": 1058,
-   "updatedAt": "2026-12-19T21:57:11Z",
+   "stargazersCount": 1060,
+   "updatedAt": "2026-12-20T15:40:59Z",
    "url": "https://github.com/rossark0/rossark-motion-skill",
    "labels": [
     "skills"
@@ -558,7 +580,7 @@
    "description": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices.",
    "fullName": "mainplane-ai/mainplane",
    "stargazersCount": 1055,
-   "updatedAt": "2026-12-19T08:24:39Z",
+   "updatedAt": "2026-12-20T07:16:05Z",
    "url": "https://github.com/mainplane-ai/mainplane",
    "labels": [
     "harness"
@@ -579,8 +601,8 @@
   {
    "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
    "fullName": "fahniazz/claude-shorts-skills",
-   "stargazersCount": 938,
-   "updatedAt": "2026-12-19T21:55:17Z",
+   "stargazersCount": 972,
+   "updatedAt": "2026-12-20T22:06:27Z",
    "url": "https://github.com/fahniazz/claude-shorts-skills",
    "labels": [
     "skills"
@@ -590,8 +612,8 @@
   {
    "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
    "fullName": "papapitufo/atlas",
-   "stargazersCount": 923,
-   "updatedAt": "2026-12-19T21:09:57Z",
+   "stargazersCount": 934,
+   "updatedAt": "2026-12-20T22:06:00Z",
    "url": "https://github.com/papapitufo/atlas",
    "labels": [
     "skills"
@@ -599,15 +621,26 @@
    "query": "claude code plugin"
   },
   {
-   "description": "A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama",
-   "fullName": "pardnchiu/Agenvoy",
-   "stargazersCount": 745,
-   "updatedAt": "2026-12-19T21:05:17Z",
-   "url": "https://github.com/pardnchiu/Agenvoy",
+   "description": "Self-hosted, open-source inventory of everything you own and where it is. AI assistant and MCP server built in.",
+   "fullName": "keptinventory/kept",
+   "stargazersCount": 738,
+   "updatedAt": "2026-12-20T18:48:46Z",
+   "url": "https://github.com/keptinventory/kept",
    "labels": [
-    "harness"
+    "mcp"
    ],
-   "query": "ai agent harness"
+   "query": "mcp server (updated)"
+  },
+  {
+   "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+   "fullName": "Sagargupta16/awesome-mcp-servers",
+   "stargazersCount": 708,
+   "updatedAt": "2026-12-20T21:50:24Z",
+   "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
   },
   {
    "description": "Claude Code Skills for software engineering workflows - Git automation, testing, and code review",
@@ -621,11 +654,22 @@
    "query": "claude code skills (updated)"
   },
   {
-   "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
-   "fullName": "Sagargupta16/awesome-mcp-servers",
-   "stargazersCount": 678,
-   "updatedAt": "2026-12-19T22:00:59Z",
-   "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+   "description": "A Kalshi trading bot and the tools to build your own: API and WebSocket clients, risk governor, guarded orders, paper trading, edge measurement, CLI and MCP server.",
+   "fullName": "ryanfrigo/kalshi-ai-trading-bot",
+   "stargazersCount": 685,
+   "updatedAt": "2026-12-20T18:51:01Z",
+   "url": "https://github.com/ryanfrigo/kalshi-ai-trading-bot",
+   "labels": [
+    "mcp"
+   ],
+   "query": "mcp server (updated)"
+  },
+  {
+   "description": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
+   "fullName": "hridaya423/kelvin",
+   "stargazersCount": 679,
+   "updatedAt": "2026-12-20T22:25:22Z",
+   "url": "https://github.com/hridaya423/kelvin",
    "labels": [
     "mcp"
    ],
@@ -634,8 +678,8 @@
   {
    "description": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
    "fullName": "Sunghwan0112/spritecast",
-   "stargazersCount": 665,
-   "updatedAt": "2026-12-19T18:54:03Z",
+   "stargazersCount": 668,
+   "updatedAt": "2026-12-20T19:57:07Z",
    "url": "https://github.com/Sunghwan0112/spritecast",
    "labels": [
     "skills"
@@ -643,59 +687,15 @@
    "query": "claude code plugin (updated)"
   },
   {
-   "description": "Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents search past decisions and post questions for you on a live board. Connects to Claude Code, Codex, Hermes, with an MCP server for anything else.",
-   "fullName": "itechmeat/open-second-brain",
-   "stargazersCount": 657,
-   "updatedAt": "2026-12-19T16:19:12Z",
-   "url": "https://github.com/itechmeat/open-second-brain",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
-   "description": "A training-free multi-agent framework for recursive self-improvement in new environments through broad-then-deep autonomous exploration and reusable memory.",
-   "fullName": "AetherLabsAI/RSIAgent",
-   "stargazersCount": 640,
-   "updatedAt": "2026-12-19T16:14:08Z",
-   "url": "https://github.com/AetherLabsAI/RSIAgent",
-   "labels": [
-    "orchestration"
-   ],
-   "query": "multi-agent framework"
-  },
-  {
-   "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-   "fullName": "rustyardorg/rustyard",
-   "stargazersCount": 638,
-   "updatedAt": "2026-12-19T22:24:37Z",
-   "url": "https://github.com/rustyardorg/rustyard",
-   "labels": [
-    "mcp"
-   ],
-   "query": "mcp server (updated)"
-  },
-  {
    "description": "NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.",
    "fullName": "gogoymh/auto-ontology-mcp",
-   "stargazersCount": 630,
-   "updatedAt": "2026-12-19T20:26:35Z",
+   "stargazersCount": 650,
+   "updatedAt": "2026-12-20T21:41:26Z",
    "url": "https://github.com/gogoymh/auto-ontology-mcp",
    "labels": [
     "mcp"
    ],
    "query": "mcp server (updated)"
-  },
-  {
-   "description": "A Claude Code plugin that interviews you, designs the whole architecture, and writes a self-contained blueprint another Claude Code instance builds from with zero context — EARS acceptance criteria and a runnable verify command on every build step. 14 project shapes, greenfield and brownfield. EN/ES.",
-   "fullName": "soyenriquerocha/the-architect",
-   "stargazersCount": 605,
-   "updatedAt": "2026-12-19T16:59:11Z",
-   "url": "https://github.com/soyenriquerocha/the-architect",
-   "labels": [
-    "skills"
-   ],
-   "query": "claude code plugin (updated)"
   }
  ]
 }

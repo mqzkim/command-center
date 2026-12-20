@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T22:30:32.660Z",
+ "at": "2026-12-20T22:30:32.793Z",
  "results": [
   {
    "name": "dashboard-js-syntax",
@@ -23,7 +23,7 @@
    "name": "projects-data",
    "ok": false,
    "healed": false,
-   "note": "gh 스냅샷(2026-12-19T21:03:22.829Z)보다 오래됨 재빌드 실패 spawnSync C:\\WINDOWS\\system32\\cmd.exe ETIMEDOUT"
+   "note": "gh 스냅샷(2026-12-20T21:03:20.816Z)보다 오래됨 재빌드 실패 spawnSync C:\\WINDOWS\\system32\\cmd.exe ETIMEDOUT"
   },
   {
    "name": "wiki-junction",

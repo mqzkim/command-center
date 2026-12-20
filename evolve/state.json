@@ -1,7 +1,7 @@
 {
  "version": 1,
- "lastRun": "2026-12-18T22:31:30.305Z",
- "consecutiveFailures": 89,
+ "lastRun": "2026-12-19T22:31:45.098Z",
+ "consecutiveFailures": 90,
  "runs": [
   {
    "date": "2026-08-23",
@@ -836,8 +836,8 @@
  "openFindings": [
   {
    "check": "projects-data",
-   "note": "gh 스냅샷(2026-12-19T21:03:22.829Z)보다 오래됨 재빌드 실패 spawnSync C:\\WINDOWS\\system32\\cmd.exe ETIMEDOUT",
-   "at": "2026-12-19T22:30:32.660Z"
+   "note": "gh 스냅샷(2026-12-20T21:03:20.816Z)보다 오래됨 재빌드 실패 spawnSync C:\\WINDOWS\\system32\\cmd.exe ETIMEDOUT",
+   "at": "2026-12-20T22:30:32.793Z"
   }
  ]
 }
