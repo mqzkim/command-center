@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:03:22.119Z",
+  "generatedAt": "2026-12-28T21:03:25.054Z",
   "source": "gh api graphql (6 calls, 46 repos: 44 non-fork + 2 fork; fetch-gh.mjs)",
   "repos": [
     {
@@ -9,39 +9,121 @@
       "isPrivate": true,
       "isFork": false,
       "primaryLanguage": "TeX",
-      "pushedAt": "2026-12-27T20:45:45Z",
+      "pushedAt": "2026-12-28T21:01:10Z",
       "createdAt": "2026-04-30T02:45:22Z",
       "stargazerCount": 0,
       "openIssues": 0,
       "defaultBranch": "main",
       "recentCommits": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "message": "ops: refresh sena-1 telemetry metrics"
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "message": "ops: refresh sena-1 telemetry metrics"
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "message": "ops: refresh sena-1 telemetry metrics"
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "message": "ops: refresh sena-1 telemetry metrics"
         },
         {
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "message": "ops: refresh sena-1 telemetry metrics"
         }
       ],
-      "commitsLast30d": 490,
+      "commitsLast30d": 512,
       "isAppsInToss": false,
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 4,
-      "significanceReason": "최근 7일 내 푸시, 30일 커밋 490, 설명 있음"
+      "significanceReason": "최근 7일 내 푸시, 30일 커밋 512, 설명 있음"
+    },
+    {
+      "name": "llm-wiki",
+      "url": "https://github.com/mqzkim/llm-wiki",
+      "description": null,
+      "isPrivate": true,
+      "isFork": false,
+      "primaryLanguage": "JavaScript",
+      "pushedAt": "2026-12-28T04:51:16Z",
+      "createdAt": "2026-04-06T21:42:42Z",
+      "stargazerCount": 0,
+      "openIssues": 0,
+      "defaultBranch": "master",
+      "recentCommits": [
+        {
+          "date": "2026-12-28",
+          "message": "knowledge: update Blogger draft status reconciliation"
+        },
+        {
+          "date": "2026-12-27",
+          "message": "knowledge: update interrupted portfolio audit response handling"
+        },
+        {
+          "date": "2026-12-18",
+          "message": "knowledge: add same-patch hotfix verification boundary"
+        },
+        {
+          "date": "2026-12-15",
+          "message": "knowledge: update pattern-scale verification"
+        },
+        {
+          "date": "2026-12-15",
+          "message": "knowledge: update performance schedule cross-checks"
+        }
+      ],
+      "commitsLast30d": 85,
+      "isAppsInToss": false,
+      "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
+      "category": "knowledge-wiki",
+      "significance": 4,
+      "significanceReason": "최근 7일 내 푸시, 30일 커밋 85"
+    },
+    {
+      "name": "command-center",
+      "url": "https://github.com/mqzkim/command-center",
+      "description": null,
+      "isPrivate": false,
+      "isFork": false,
+      "primaryLanguage": "JavaScript",
+      "pushedAt": "2026-12-27T22:31:22Z",
+      "createdAt": "2026-08-22T15:02:39Z",
+      "stargazerCount": 0,
+      "openIssues": 0,
+      "defaultBranch": "master",
+      "recentCommits": [
+        {
+          "date": "2026-12-27",
+          "message": "evolve-run: 2026-12-28 pipeline artifacts"
+        },
+        {
+          "date": "2026-12-26",
+          "message": "evolve-run: 2026-12-27 pipeline artifacts"
+        },
+        {
+          "date": "2026-12-25",
+          "message": "evolve-run: 2026-12-26 pipeline artifacts"
+        },
+        {
+          "date": "2026-12-24",
+          "message": "evolve-run: 2026-12-25 pipeline artifacts"
+        },
+        {
+          "date": "2026-12-23",
+          "message": "evolve-run: 2026-12-24 pipeline artifacts"
+        }
+      ],
+      "commitsLast30d": 30,
+      "isAppsInToss": false,
+      "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
+      "category": "side-project",
+      "significance": 4,
+      "significanceReason": "최근 7일 내 푸시, 30일 커밋 30"
     },
     {
       "name": "roastsmysite",
@@ -83,47 +165,6 @@
       "category": "side-project",
       "significance": 4,
       "significanceReason": "최근 7일 내 푸시, 30일 커밋 5"
-    },
-    {
-      "name": "llm-wiki",
-      "url": "https://github.com/mqzkim/llm-wiki",
-      "description": null,
-      "isPrivate": true,
-      "isFork": false,
-      "primaryLanguage": "JavaScript",
-      "pushedAt": "2026-12-27T03:18:35Z",
-      "createdAt": "2026-04-06T21:42:42Z",
-      "stargazerCount": 0,
-      "openIssues": 0,
-      "defaultBranch": "master",
-      "recentCommits": [
-        {
-          "date": "2026-12-27",
-          "message": "knowledge: update interrupted portfolio audit response handling"
-        },
-        {
-          "date": "2026-12-18",
-          "message": "knowledge: add same-patch hotfix verification boundary"
-        },
-        {
-          "date": "2026-12-15",
-          "message": "knowledge: update pattern-scale verification"
-        },
-        {
-          "date": "2026-12-15",
-          "message": "knowledge: update performance schedule cross-checks"
-        },
-        {
-          "date": "2026-12-15",
-          "message": "knowledge: document topic selection module shadowing"
-        }
-      ],
-      "commitsLast30d": 84,
-      "isAppsInToss": false,
-      "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
-      "category": "knowledge-wiki",
-      "significance": 4,
-      "significanceReason": "최근 7일 내 푸시, 30일 커밋 84"
     },
     {
       "name": "cafe-review-reply-generator",
@@ -237,47 +278,6 @@
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 4,
       "significanceReason": "최근 7일 내 푸시, 앱인토스"
-    },
-    {
-      "name": "command-center",
-      "url": "https://github.com/mqzkim/command-center",
-      "description": null,
-      "isPrivate": false,
-      "isFork": false,
-      "primaryLanguage": "JavaScript",
-      "pushedAt": "2026-12-26T22:31:14Z",
-      "createdAt": "2026-08-22T15:02:39Z",
-      "stargazerCount": 0,
-      "openIssues": 0,
-      "defaultBranch": "master",
-      "recentCommits": [
-        {
-          "date": "2026-12-26",
-          "message": "evolve-run: 2026-12-27 pipeline artifacts"
-        },
-        {
-          "date": "2026-12-25",
-          "message": "evolve-run: 2026-12-26 pipeline artifacts"
-        },
-        {
-          "date": "2026-12-24",
-          "message": "evolve-run: 2026-12-25 pipeline artifacts"
-        },
-        {
-          "date": "2026-12-23",
-          "message": "evolve-run: 2026-12-24 pipeline artifacts"
-        },
-        {
-          "date": "2026-12-22",
-          "message": "evolve-run: 2026-12-23 pipeline artifacts"
-        }
-      ],
-      "commitsLast30d": 30,
-      "isAppsInToss": false,
-      "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
-      "category": "side-project",
-      "significance": 4,
-      "significanceReason": "최근 7일 내 푸시, 30일 커밋 30"
     },
     {
       "name": "app-in-toss",
@@ -494,7 +494,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 105일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 106일 전, 앱인토스"
     },
     {
       "name": "nailmap",
@@ -573,7 +573,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 105일 전, 앱인토스, 오픈 이슈 16"
+      "significanceReason": "마지막 푸시 106일 전, 앱인토스, 오픈 이슈 16"
     },
     {
       "name": "seoul-house-from-space",
@@ -648,7 +648,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 106일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 107일 전, 앱인토스"
     },
     {
       "name": "helix-space",
@@ -681,7 +681,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 1,
-      "significanceReason": "마지막 푸시 106일 전"
+      "significanceReason": "마지막 푸시 107일 전"
     },
     {
       "name": "launch-deck",
@@ -722,7 +722,7 @@
       "aitEvidence": "README mentions toss",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "subway-timer",
@@ -791,7 +791,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 127일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 128일 전, 앱인토스"
     },
     {
       "name": "bamti-translator",
@@ -868,7 +868,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 127일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 128일 전, 앱인토스"
     },
     {
       "name": "launch-deck-gtest-4c3f5fea",
@@ -897,7 +897,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "launch-deck-gtest-smoke",
@@ -934,7 +934,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "launch-deck-gtest-165ccf97",
@@ -963,7 +963,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "launch-deck-gtest-0a2ab922",
@@ -992,7 +992,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "launch-deck-gtest-fe1e2bc1",
@@ -1021,7 +1021,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 127일 전"
+      "significanceReason": "마지막 푸시 128일 전"
     },
     {
       "name": "naeheunjeok",
@@ -1094,7 +1094,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 130일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 131일 전, 앱인토스"
     },
     {
       "name": "kid-cheer-call",
@@ -1166,7 +1166,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 138일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 139일 전, 앱인토스"
     },
     {
       "name": "eomma-choiae",
@@ -1237,7 +1237,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 146일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 147일 전, 앱인토스"
     },
     {
       "name": "agent-factory",
@@ -1278,7 +1278,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 1,
-      "significanceReason": "마지막 푸시 148일 전"
+      "significanceReason": "마지막 푸시 149일 전"
     },
     {
       "name": "nail-map",
@@ -1303,7 +1303,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 153일 전"
+      "significanceReason": "마지막 푸시 154일 전"
     },
     {
       "name": "seoul-house-from-space-support",
@@ -1328,7 +1328,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "landing-docs",
       "significance": 1,
-      "significanceReason": "마지막 푸시 168일 전"
+      "significanceReason": "마지막 푸시 169일 전"
     },
     {
       "name": "coffee",
@@ -1374,7 +1374,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 174일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 175일 전, 앱인토스"
     },
     {
       "name": "diamond-gather",
@@ -1409,7 +1409,7 @@
       ],
       "stageNote": "단계 추정 없음 — stageEvidence는 gh 파일 트리 관찰값. 단계의 진실은 .launch/launch-status.json",
       "significance": 2,
-      "significanceReason": "마지막 푸시 174일 전, 앱인토스"
+      "significanceReason": "마지막 푸시 175일 전, 앱인토스"
     },
     {
       "name": "korean-review-tone-kit",
@@ -1450,7 +1450,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 2,
-      "significanceReason": "마지막 푸시 233일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 234일 전, 설명 있음"
     },
     {
       "name": "hermes-agent",
@@ -1509,7 +1509,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 2,
-      "significanceReason": "마지막 푸시 239일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 240일 전, 설명 있음"
     },
     {
       "name": "tradingagents-sena-trader",
@@ -1550,7 +1550,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 2,
-      "significanceReason": "마지막 푸시 239일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 240일 전, 설명 있음"
     },
     {
       "name": "mqzkim.github.io",
@@ -1591,7 +1591,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "landing-docs",
       "significance": 1,
-      "significanceReason": "마지막 푸시 239일 전"
+      "significanceReason": "마지막 푸시 240일 전"
     },
     {
       "name": "hermes-agent-board",
@@ -1632,7 +1632,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 1,
-      "significanceReason": "마지막 푸시 239일 전"
+      "significanceReason": "마지막 푸시 240일 전"
     },
     {
       "name": "tuist",
@@ -1675,7 +1675,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "landing-docs",
       "significance": 2,
-      "significanceReason": "마지막 푸시 248일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 249일 전, 설명 있음"
     },
     {
       "name": "beautify-me",
@@ -1708,7 +1708,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 252일 전"
+      "significanceReason": "마지막 푸시 253일 전"
     },
     {
       "name": "llm-usage",
@@ -1737,7 +1737,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 253일 전"
+      "significanceReason": "마지막 푸시 254일 전"
     },
     {
       "name": "briefme",
@@ -1778,7 +1778,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 1,
-      "significanceReason": "마지막 푸시 253일 전"
+      "significanceReason": "마지막 푸시 254일 전"
     },
     {
       "name": "short_youtube",
@@ -1819,7 +1819,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 2,
-      "significanceReason": "마지막 푸시 254일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 255일 전, 설명 있음"
     },
     {
       "name": "community-growth-hacker",
@@ -1844,7 +1844,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "knowledge-wiki",
       "significance": 1,
-      "significanceReason": "마지막 푸시 255일 전"
+      "significanceReason": "마지막 푸시 256일 전"
     },
     {
       "name": "harness-infra",
@@ -1885,7 +1885,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 2,
-      "significanceReason": "마지막 푸시 255일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 256일 전, 설명 있음"
     },
     {
       "name": "helix-co",
@@ -1926,7 +1926,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 2,
-      "significanceReason": "마지막 푸시 255일 전, 설명 있음, 오픈 이슈 90"
+      "significanceReason": "마지막 푸시 256일 전, 설명 있음, 오픈 이슈 90"
     },
     {
       "name": "gst",
@@ -1951,7 +1951,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "side-project",
       "significance": 1,
-      "significanceReason": "마지막 푸시 259일 전"
+      "significanceReason": "마지막 푸시 260일 전"
     },
     {
       "name": "llm-lean-startup",
@@ -1992,7 +1992,7 @@
       "aitEvidence": "no granite.config.ts, no @apps-in-toss dep, no toss mention",
       "category": "harness-ai-infra",
       "significance": 2,
-      "significanceReason": "마지막 푸시 259일 전, 설명 있음"
+      "significanceReason": "마지막 푸시 260일 전, 설명 있음"
     }
   ]
 }
